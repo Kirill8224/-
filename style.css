@@ -1,0 +1,54 @@
+h1 {
+  color: brown;
+}
+.osnova {
+  display: grid;
+}
+.main {
+  text-align: center;
+}
+
+img {
+  width: 600px;
+  height: 400px;
+}
+
+a, h1, h2{
+  color: brown;
+}
+
+ul {
+  display: inline-block;
+  text-align: left;
+  padding: 0;
+}
+
+p {
+  margin: 0 500px;
+  width: 800px;
+}
+
+span {
+  margin: 0 500px;
+  width: 800px;
+}
+
+.nav {
+  background-color: black;
+  color: aliceblue;
+}
+
+.nav a {
+  border-style: solid;
+  color: aliceblue;
+}
+
+
+.nav a:hover {
+  border-style: solid;
+  color: rgb(77, 76, 76);
+}
+
+a:hover {
+  color: rgb(122, 72, 72);
+}
